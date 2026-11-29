@@ -39,7 +39,9 @@ html,body{margin:0;padding:0;min-height:100%;background:#101012}
 #fm-site .card h3{color:#f1dfb5;font-size:20px;line-height:1.25;margin:0 0 9px;padding-right:28px}
 #fm-site .card p{margin:0;color:#eee6d8}
 #fm-site .work-img{display:block;width:fit-content;max-width:100%;height:auto;max-height:220px;margin:12px auto 0;border:1px solid #7d5b2d;border-radius:4px;background:#120f10;box-shadow:0 4px 12px #0006}
-#fm-site .about-photo{display:block;width:100%;height:auto;margin-top:12px;border:1px solid #7d5b2d;border-radius:6px;background:#120f10;box-shadow:0 4px 14px #0007}
+#fm-site .about-photo{display:block;width:auto;max-width:100%;height:auto;max-height:230px;margin:12px auto 0;border:1px solid #7d5b2d;border-radius:6px;background:#120f10;box-shadow:0 4px 14px #0007;object-fit:contain}
+#fm-site .about-photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+#fm-site .about-photo-pair .about-photo{width:100%;height:190px;max-height:190px;margin:0}
 #fm-site .unit-link{display:flex;width:100%;text-align:left;align-items:center;justify-content:space-between;min-height:92px;transition:transform .18s,border-color .18s,box-shadow .18s;cursor:pointer}
 #fm-site .unit-link:hover,#fm-site .unit-link:focus{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 8px 22px #c79e3c2a}
 #fm-site .unit-link span:last-child{color:var(--gold);font-size:24px;transition:transform .2s}
@@ -59,7 +61,7 @@ html,body{margin:0;padding:0;min-height:100%;background:#101012}
 @keyframes flash{from{opacity:.75}to{opacity:0}}
 #fm-site .watch-badge{animation:spinWatch 28s linear infinite}
 @keyframes spinWatch{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-@media(max-width:620px){#fm-site .cards{grid-template-columns:1fr}#fm-site .topbar{align-items:center}#fm-site .top-ornament{display:none}#fm-site .brand{font-size:16px}#fm-site .intro{min-height:100dvh}#fm-site .work-img{max-height:190px}}
+@media(max-width:620px){#fm-site .cards{grid-template-columns:1fr}#fm-site .about-photo-pair{grid-template-columns:1fr}#fm-site .about-photo{max-height:195px}#fm-site .about-photo-pair .about-photo{height:175px;max-height:175px}#fm-site .topbar{align-items:center}#fm-site .top-ornament{display:none}#fm-site .brand{font-size:16px}#fm-site .intro{min-height:100dvh}#fm-site .work-img{max-height:190px}}
 @media(prefers-reduced-motion:reduce){#fm-site *,#fm-site *:before,#fm-site *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 
@@ -227,9 +229,9 @@ html,body{margin:0;padding:0;min-height:100%;background:#101012}
       '<div class="view-head"><div class="eyebrow">Apresentação</div><h2>Sobre mim</h2><p class="subhead">Márcio Gabriel · 16 anos · 2º ano do Ensino Médio · Automação Industrial</p></div>' +
       '<div class="cards">' +
         '<article class="card">' + cardSigilHtml + '<h3>Quem sou</h3><p>Gosto de passar meu tempo vendo animes, jogando futebol e conversando com meus amigos.</p><img src="WhatsApp%20Image%202026-11-24%20at%2001.15.39.jpeg" alt="Foto de Quem sou" class="about-photo" loading="lazy"></article>' +
-        '<article class="card">' + cardSigilHtml + '<h3>Minhas qualidades</h3><p>Empatia · Persistência · Honestidade</p><img src="13b847d5-494e-43af-bd57-57d25fa5aa89.jpeg" alt="Foto de Minhas qualidades" class="about-photo" loading="lazy"></article>' +
+        '<article class="card">' + cardSigilHtml + '<h3>Minhas qualidades</h3><p>Empatia · Persistência · Honestidade</p><div class="about-photo-pair"><img src="13b847d5-494e-43af-bd57-57d25fa5aa89.jpeg" alt="Foto de Minhas qualidades" class="about-photo" loading="lazy"><img src="27b98ad1-6619-442d-a02c-b466cab5f3f0.jpeg" alt="Foto de Metas em Minhas qualidades" class="about-photo" loading="lazy"></div></article>' +
         '<article class="card">' + cardSigilHtml + '<h3>Conquistas</h3><p>Copa Mata Sul Sub-16 · Vice-campeonato da Copa Mata Sul Sub-17 · Aprovado no SESI</p><img src="WhatsApp%20Image%202026-11-24%20at%2000.45.26%20%281%29.jpeg" alt="Foto de Conquistas" class="about-photo" loading="lazy"></article>' +
-        '<article class="card">' + cardSigilHtml + '<h3>Metas</h3><p>Ganhar o Pernambucano Fut-7 · Passar de ano · Tirar uma boa nota no SSA 2</p><img src="27b98ad1-6619-442d-a02c-b466cab5f3f0.jpeg" alt="Foto de Metas" class="about-photo" loading="lazy"></article>' +
+        '<article class="card">' + cardSigilHtml + '<h3>Metas</h3><p>Ganhar o Pernambucano Fut-7 · Passar de ano · Tirar uma boa nota no SSA 2</p></article>' +
       '</div>' +
       '<div class="quote">“Uma lição sem dor não tem significado.” — Edward Elric</div>' +
       '<article class="card" style="margin-top:14px">' + cardSigilHtml + '<h3>Por que escolhi Fullmetal Alchemist</h3><p>Escolhi o tema de Fullmetal Alchemist porque a jornada dos irmãos Elric me ensinou que cometer erros e enfrentar momentos difíceis faz parte do amadurecimento. Mais do que os tombos que levamos, o que realmente importa é a nossa capacidade de levantar, aprender com as falhas e continuar caminhando com as próprias pernas, transformando dificuldades em força.</p></article>' +
