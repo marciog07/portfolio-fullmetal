@@ -38,8 +38,7 @@ html,body{margin:0;padding:0;min-height:100%;background:#101012}
 #fm-site .work:hover:after{transform:rotate(60deg);opacity:.55}
 #fm-site .card h3{color:#f1dfb5;font-size:20px;line-height:1.25;margin:0 0 9px;padding-right:28px}
 #fm-site .card p{margin:0 0 12px;color:#eee6d8}
-#fm-site .work-img{display:block;width:100%;height:175px;margin:auto 0 0;border:1px solid #7d5b2d;border-radius:4px;background:#120f10;box-shadow:0 4px 12px #0006;object-fit:fill}
-#fm-site .about-photo{display:block;width:100%;height:165px;margin:auto 0 0;border:1px solid #7d5b2d;border-radius:6px;background:#120f10;box-shadow:0 4px 14px #0007;object-fit:fill}
+#fm-site .work-img,#fm-site .about-photo{display:block;width:100%;height:225px;margin:auto 0 0;border:1px solid #7d5b2d;border-radius:6px;background:#120f10;box-shadow:0 4px 14px #0007;object-fit:cover;object-position:center}
 #fm-site .unit-link{display:flex;flex-direction:row;width:100%;text-align:left;align-items:center;justify-content:space-between;min-height:92px;transition:transform .18s,border-color .18s,box-shadow .18s;cursor:pointer}
 #fm-site .unit-link p{margin:0}
 #fm-site .unit-link:hover,#fm-site .unit-link:focus{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 8px 22px #c79e3c2a}
@@ -60,7 +59,7 @@ html,body{margin:0;padding:0;min-height:100%;background:#101012}
 @keyframes flash{from{opacity:.75}to{opacity:0}}
 #fm-site .watch-badge{animation:spinWatch 28s linear infinite}
 @keyframes spinWatch{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-@media(max-width:620px){#fm-site .cards{grid-template-columns:1fr}#fm-site .work-img{height:155px}#fm-site .about-photo{height:150px}#fm-site .topbar{align-items:center}#fm-site .top-ornament{display:none}#fm-site .brand{font-size:16px}#fm-site .intro{min-height:100dvh}}
+@media(max-width:620px){#fm-site .cards{grid-template-columns:1fr}#fm-site .work-img,#fm-site .about-photo{height:200px}#fm-site .topbar{align-items:center}#fm-site .top-ornament{display:none}#fm-site .brand{font-size:16px}#fm-site .intro{min-height:100dvh}}
 @media(prefers-reduced-motion:reduce){#fm-site *,#fm-site *:before,#fm-site *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 
